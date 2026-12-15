@@ -1,0 +1,10 @@
+{
+  "status": "resolved",
+  "verdict": "PARTY_B",
+  "execution_result": "SUCCESS",
+  "mode": "Studionet simulation",
+  "contract_state_hash": "3484141aca2ad702f8405a92cce7ecee9ef3b30c762555e17ba6c0147c7b9113",
+  "calldata_sha256": "6dea7ab176616a5a32b6d83982e5906b33bdcadf301532f28079a6e27f95448b",
+  "contract_sha256": "0da64b017b6fadd5cdcab3c49866640e0404c0f7e152e03227ba5420837cc43e",
+  "upstream_revision": "764454f95bb1fe02faf311b82e49e622c66e7216"
+}
