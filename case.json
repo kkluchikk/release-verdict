@@ -1,0 +1,51 @@
+{
+  "version": 89,
+  "blocks": [
+    {
+      "height": 280075855,
+      "hash": "BoBKeqkBGaRkEtL59aATm5rtV72PxxXb9s4d2Sb1iXkd",
+      "parent": "ADb3GjQgLPn214AwrGvdTNAC9QCRFZJ4TZnf79WPENGC",
+      "epoch": "Ev7dM1XNEe8PS9rrqjkUt2KAkzc4NYtK9ihRAs2SJstE",
+      "timestamp_utc": "2026-12-01T00:00:41.263569583Z",
+      "advertised_version": 89
+    },
+    {
+      "height": 280150854,
+      "hash": "78EG59oSmrXee3cNHxnizB839ztDGWsDx3FUPqQy5acL",
+      "parent": "AHsZJJ87ESxnvg5ppby1niyCFQLQysPHsyY7DX3i6TKU",
+      "epoch": "63fRWmvEZRC9UK1iD5qmETnkqgPFvqAkE6iHs3qQ2umP",
+      "timestamp_utc": "2026-12-01T12:27:54.701737473Z",
+      "advertised_version": 89,
+      "active_version": 88
+    },
+    {
+      "height": 280150855,
+      "hash": "F31rHN1dHCPNJnNY61VP7wDpSkaDyLbybAjn6i3ERAJL",
+      "parent": "78EG59oSmrXee3cNHxnizB839ztDGWsDx3FUPqQy5acL",
+      "epoch": "3Ls6edYnupxdkhvcxmMvJ9GvKcrZi9gs1yesrPUVay5R",
+      "timestamp_utc": "2026-12-01T12:27:55.293649042Z",
+      "advertised_version": 89,
+      "active_version": 89
+    }
+  ],
+  "epoch_anchors": [
+    {
+      "height": 280150634,
+      "hash": "9hDLo6kKnVAGkemy2FxiZwiLJ4drbYrY85H7vJGDiSix",
+      "parent": "7iX9D8mQB66NAcS3fP2jM3LZey977nzMfPMCN1H5aKi2",
+      "epoch": "63fRWmvEZRC9UK1iD5qmETnkqgPFvqAkE6iHs3qQ2umP",
+      "timestamp_utc": "2026-12-01T12:25:38.983016950Z",
+      "advertised_version": 89,
+      "active_version": 88
+    },
+    {
+      "height": 280150878,
+      "hash": "AN2aJUVL9cza24nzwqXFNGWMXhBHEsNo9rtB4YL7H4y5",
+      "parent": "EMSXB5QfmPjdoGW4sdNhWkFVgLZSWyTF56ppe77RfmoU",
+      "epoch": "3Ls6edYnupxdkhvcxmMvJ9GvKcrZi9gs1yesrPUVay5R",
+      "timestamp_utc": "2026-12-01T12:28:09.916465482Z",
+      "advertised_version": 89,
+      "active_version": 89
+    }
+  ]
+}
